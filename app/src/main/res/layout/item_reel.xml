@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- Video -->
+    <VideoView
+        android:id="@+id/reelVideoView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <!-- Caption bottom-left -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="72dp"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:id="@+id/reelUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@username"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/reelCaption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Caption..."
+            android:textColor="@android:color/white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Action buttons right side -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingEnd="12dp"
+        android:paddingBottom="20dp">
+
+        <!-- Like -->
+        <ImageButton
+            android:id="@+id/reelLike"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/favorite_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/reelLikeCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Comment -->
+        <ImageButton
+            android:id="@+id/reelComment"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/tooltip_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/reelCommentCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Repost -->
+        <ImageButton
+            android:id="@+id/reelRepost"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/sync_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/reelRepostCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="@android:color/white"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

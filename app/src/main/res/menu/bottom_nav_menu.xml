@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/home_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="" />
+    <item
+        android:id="@+id/reels"
+        android:icon="@drawable/video_library_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="" />
+    <item
+        android:id="@+id/chat"
+        android:icon="@drawable/chat_bubble_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="" />
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/search_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="" />
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/person_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="" />
+</menu>

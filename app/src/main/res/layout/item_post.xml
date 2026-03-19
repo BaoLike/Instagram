@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/postUser"
+        android:text="username"
+        android:textStyle="bold"
+        android:textColor="#fff"
+        android:textSize="14sp"
+        android:layout_height="25dp"
+        android:layout_width="200dp"/>
+
+    <!-- Post image -->
+    <ImageView
+        android:id="@+id/postImage"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="8dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/linh" />
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+
+        <ImageButton
+            android:id="@+id/like"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/favorite_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#888888"
+            android:backgroundTint="#000"/>
+
+        <ImageButton
+            android:id="@+id/comment"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/tooltip_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#888888"
+            android:backgroundTint="#000"/>
+
+        <ImageView
+            android:id="@+id/repost"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="12dp"
+            app:srcCompat="@drawable/sync_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+            app:tint="#888888"
+            android:backgroundTint="#000"/>
+    </LinearLayout>
+
+</LinearLayout>
